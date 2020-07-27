@@ -19,7 +19,8 @@ https://github.com/peterbuga/HASS-sonoff-ewelink -> Seguir las notas del autor
 Se consigue instalando el componente Tuya: https://www.home-assistant.io/integrations/tuya/k -> Seguir las notas del autor
 
 # Plugins integración cámaras Yi
-Requiere modificar firmware de la cámara: https://github.com/TheCrypt0/yi-hack-v4#supported-cameras
+* Notas oficiales: https://www.home-assistant.io/integrations/yi/
+* Requiere modificar firmware de la cámara: https://github.com/TheCrypt0/yi-hack-v4#supported-cameras
 
 # Configuración en HA del RTSP para poder trabajar con las cámaras anteriores
 * https://github.com/TheCrypt0/yi-hack-v4/wiki/Home-Assistant-RTSP-configuration
