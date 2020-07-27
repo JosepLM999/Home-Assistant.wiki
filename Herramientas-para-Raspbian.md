@@ -1,3 +1,3 @@
 * SSH / Putty para Windws: https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 * Docker: https://github.com/JosepLM999/Home-Assistant/wiki/Configuraci%C3%B3n-de-Home-Assistant#instalaci%C3%B3n-docker
-* Creación certificates SSL: * https://letsencrypt.org/   |     https://certbot.eff.org/
+* Creación certificates SSL: * https://letsencrypt.org/   |     https://certbot.eff.org/    |    Explicación SSL: https://www.atareao.es/tutorial/nube-en-la-raspberry-pi/acceder-a-tu-raspberry-de-forma-segura/
