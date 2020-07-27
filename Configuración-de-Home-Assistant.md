@@ -29,6 +29,7 @@ Se consigue instalando el componente Tuya: https://www.home-assistant.io/integra
 # Instalación Docker
 https://ugeek.github.io/blog/post/2019-02-03-instalar-docker-en-raspberry-pi-con-raspbian.html
 
-# Instalación DuckDNS
+# Instalación DuckDNS (Acceso seguro https)
 https://domology.es/implentar-duckdns-y-lets-encrypt-en-nuestro-ha/
 Configuración para actualizar la DNS en duckdns cada 5min: https://www.duckdns.org/install.jsp
+pasos seguidos para configurar Duck (todos se realizan desde el terminal) https://domology.es/implentar-duckdns-y-lets-encrypt-en-nuestro-ha/
