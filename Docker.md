@@ -1,3 +1,13 @@
+## Introducción a Docker
+Docker trabaja con imágenes y contenedores. Una imagen es un paquete que incluye "todo lo que necesita" una determinada tecnología para funcionar.
+
+Las imágenes se inicializan en una o varias instancias que se denominan contenedores. De esta forma solo tienes que crear el contenedor y a funcionar. Por supuesto, podemos incluso tener varios contenedores de una misma imagen ejecutándose simultáneamente.
+
+Muchos desarrolladores ofrecen sus aplicaciones como un contenedor. Algunas de ellas están en https://hub.docker.com/, el repositorio de Docker. En otras ocasiones los desarrolladores alojan sus docker en su propia página web, o en github, entre otros.
+
+
+
+
 Uso de docker:
 
 * Listar las imagenes docker del sistema: 
