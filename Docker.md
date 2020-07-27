@@ -4,5 +4,5 @@ Uso de docker:
 
 
 ```bash
-ha core update --version=0.XX.X
+sudo docker images
 ```
