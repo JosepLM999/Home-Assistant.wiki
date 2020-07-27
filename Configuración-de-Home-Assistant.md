@@ -4,7 +4,7 @@ Mis Notas
 
 # Instalación inicial en Raspberry 4
 La instalación en Raspberry puede realizarse por varios métodos: <br>
-1- Método rápido y automático a través de una imagen con un SO mínimo y HA ya integrado 
+1- Método rápido y automático a través de una imagen con un SO mínimo y HA ya integrado (Hass.io)
 2- Método manual. Intalación previa del SO raspbian y posterior instalación de HA siguiendo los pasos indicados en la web oficial de HA
 
 Diferencias: En 1 se instala el sistema oficial de pluguins automáticos EN 2 tenemos mayor control y acceso al SO
