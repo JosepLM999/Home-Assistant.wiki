@@ -35,6 +35,10 @@ iniciar el contenedor:
 ```bash
 sudo docker start <MyContainer>
 ```
+* ejecutar una imagen en un contendor:
+```bash
+docker run -d --name nombreContenedor -p puertoHost:puertoGuest nombreImagen
+```
 para parar el contenedor:
 ```bash
 sudo docker stop MyContainer
@@ -47,5 +51,11 @@ estadisticas del contendor:
 ```bash
 docker stats
 ```
+Lista de contenedores :
+```bash
+sudo docker ps -a (corriendo o No)
+sudo docker ps (en ejecución)
+```
+
 
 
