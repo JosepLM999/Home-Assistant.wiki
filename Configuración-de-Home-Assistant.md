@@ -31,3 +31,4 @@ https://ugeek.github.io/blog/post/2019-02-03-instalar-docker-en-raspberry-pi-con
 
 # Instalación DuckDNS
 https://domology.es/implentar-duckdns-y-lets-encrypt-en-nuestro-ha/
+Configuración para actualizar la DNS en duckdns cada 5min: https://www.duckdns.org/install.jsp
