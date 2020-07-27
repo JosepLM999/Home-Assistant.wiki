@@ -12,6 +12,9 @@ Los pasos de la configuración están en : https://www.home-assistant.io/docs/in
 
 # Plugins instalados y probados
 
+# HACS
+https://hacs.xyz/docs/installation/manual
+
 # Plugins dispositivos SONOFF
 https://github.com/peterbuga/HASS-sonoff-ewelink -> Seguir las notas del autor
 
