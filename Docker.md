@@ -18,7 +18,7 @@ sudo docker images [--help]
 ```bash
 sudo docker pull <nombre_de_imagen>
 ```
-* extraer una imagenes: 
+* Borrar una imagenes: 
 ```bash
 sudo docker rmi nombreImagen
 ```
