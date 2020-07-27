@@ -18,6 +18,10 @@ sudo docker images [--help]
 ```bash
 sudo docker pull <nombre_de_imagen>
 ```
+* extraer una imagenes: 
+```bash
+sudo docker rmi nombreImagen
+```
 * ejecutar una imagenes :
 al ejecutar una imagen se crea un contenedor a partir de ella 
 ```bash
