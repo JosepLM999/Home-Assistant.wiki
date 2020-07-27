@@ -1,0 +1,2 @@
+* COnfiguración: berryboot-20200612 en SSD para el arranqued + SO raspbian instalado en SSD externa por USB 
+Tras realizar una actualización del firmware de la raspberry el sistema dejó de arrancar -> SOlución reinstalar la parte del SSD seleccionando la opción ficheros existentes -> Se mantuvo toda la instalación y configuraciones del SO y de HA
